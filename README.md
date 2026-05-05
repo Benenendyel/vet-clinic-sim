@@ -20,8 +20,8 @@ improvement.
 
 ## How to Run
 
-mvn compile
-mvn exec:java
+1. mvn compile
+2. mvn exec:java
 
 ## Project Structure
 
